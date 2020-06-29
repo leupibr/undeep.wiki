@@ -12,8 +12,7 @@ upstream django {
 }
 
 server {
-  listen 443;
-  ssl on;
+  listen 443 ssl;
   ssl_certificate <PATH_TO_PUBLIC_KEY>;
   ssl_certificate_key <PATH_TO_PRIVATE_KEY>;
   server_name <NAME_OF_THE_SERVER>;
